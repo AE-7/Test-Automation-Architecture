@@ -1,0 +1,4 @@
+# Options globales pour Robot Framework
+testdoc: Test documentation
+loglevel: INFO
+outputdir: reports

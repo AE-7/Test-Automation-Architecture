@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2026-03-11T18:26:33.031610" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="d:\Test Automation Architecture\tests">
+<suite id="s1-s1" name="Suites" source="d:\Test Automation Architecture\tests\suites">
+<suite id="s1-s1-s1" name="Web Tests" source="d:\Test Automation Architecture\tests\suites\web_tests.robot">
+<test id="s1-s1-s1-t1" name="Login And Navigate To Home" line="9">
+<kw name="Open Browser To Login Page" owner="LoginPage">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-11T18:26:33.942512" level="INFO">Opening browser 'firefox' to base url 'https://mlogin.wam-ba.sso.intraorange/login?TARGET=https://mytools-portal.sso-test.infra.ftgroup/binbeemytools/Home/Portfolio'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>firefox</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-11T18:26:33.941258" elapsed="15.502362"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-11T18:26:49.444382" elapsed="0.328467"/>
+</kw>
+<status status="PASS" start="2026-03-11T18:26:33.938521" elapsed="15.835122"/>
+</kw>
+<kw name="Login With Credentials" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-11T18:26:49.780039" level="INFO">Typing text 'FGJF5060' into text field 'id=user'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-11T18:26:49.777390" elapsed="0.227414"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-11T18:26:50.005302" level="INFO">Typing text 'A{~p4g%KCsMA{86wkZ6O' into text field 'id=password'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-11T18:26:50.005038" elapsed="0.020846"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-11T18:26:50.026371" level="INFO">Clicking element '//*[@id='spanLinkValidForm']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-11T18:26:50.026122" elapsed="1.208808"/>
+</kw>
+<arg>FGJF5060</arg>
+<arg>A{~p4g%KCsMA{86wkZ6O</arg>
+<status status="PASS" start="2026-03-11T18:26:49.775262" elapsed="1.460277"/>
+</kw>
+<kw name="Verify Home Page Loaded" owner="HomePage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-03-11T18:27:11.364348" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-11T18:27:11.364913" level="FAIL">Element 'xpath=//span[contains(.,'Accès à MAESTRO RESEAU INT G4')]' not visible after 20 seconds.</msg>
+<arg>${WELCOME_TEXT}</arg>
+<arg>timeout=20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-03-11T18:26:51.239050" elapsed="20.334846">Element 'xpath=//span[contains(.,'Accès à MAESTRO RESEAU INT G4')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<arg>${WELCOME_TEXT}</arg>
+<arg>Accès à MAESTRO RESEAU INT G4</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" start="2026-03-11T18:27:11.574975" elapsed="0.000439"/>
+</kw>
+<status status="FAIL" start="2026-03-11T18:26:51.237888" elapsed="20.338157">Element 'xpath=//span[contains(.,'Accès à MAESTRO RESEAU INT G4')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-11T18:27:11.577736" elapsed="0.000461"/>
+</kw>
+<doc>Test de login web et navigation</doc>
+<tag>smoke</tag>
+<tag>web</tag>
+<status status="FAIL" start="2026-03-11T18:26:33.936116" elapsed="37.643931">Element 'xpath=//span[contains(.,'Accès à MAESTRO RESEAU INT G4')]' not visible after 20 seconds.</status>
+</test>
+<test id="s1-s1-s1-t2" name="Test case number 2" line="17">
+<kw name="Open Browser To Login Pagee">
+<msg time="2026-03-11T18:27:11.594668" level="FAIL">No keyword with name 'Open Browser To Login Pagee' found. Did you mean:
+    LoginPage.Open Browser To Login Page</msg>
+<status status="FAIL" start="2026-03-11T18:27:11.593892" elapsed="0.003043">No keyword with name 'Open Browser To Login Pagee' found. Did you mean:
+    LoginPage.Open Browser To Login Page</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-11T18:27:11.599441" elapsed="0.000939"/>
+</kw>
+<doc>Un autre test web</doc>
+<tag>web</tag>
+<status status="FAIL" start="2026-03-11T18:27:11.585882" elapsed="0.016479">No keyword with name 'Open Browser To Login Pagee' found. Did you mean:
+    LoginPage.Open Browser To Login Page</status>
+</test>
+<kw name="Generate Reports" owner="BaseTest" type="TEARDOWN">
+<kw name="Run Process" owner="Process">
+<msg time="2026-03-11T18:27:11.613894" level="INFO">Starting process:
+python "d:\Test Automation Architecture\resources\common\..\..\generate_reports.py" reports</msg>
+<msg time="2026-03-11T18:27:11.736180" level="INFO">Waiting for process to complete.</msg>
+<msg time="2026-03-11T18:27:17.909224" level="INFO">Process completed.</msg>
+<arg>python</arg>
+<arg>d:\\Test Automation Architecture\\resources\\common${/}..${/}..${/}generate_reports.py</arg>
+<arg>reports</arg>
+<doc>Runs a process and waits for it to complete.</doc>
+<status status="PASS" start="2026-03-11T18:27:11.612306" elapsed="6.297255"/>
+</kw>
+<doc>Lance le script Python de génération de rapports après la suite</doc>
+<status status="PASS" start="2026-03-11T18:27:11.610586" elapsed="6.299156"/>
+</kw>
+<status status="FAIL" start="2026-03-11T18:26:33.125385" elapsed="44.784455"/>
+</suite>
+<status status="FAIL" start="2026-03-11T18:26:33.122055" elapsed="44.789797"/>
+</suite>
+<status status="FAIL" start="2026-03-11T18:26:33.059364" elapsed="44.854297"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+<stat pass="0" fail="2" skip="0">web</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="2" skip="0">Tests</stat>
+<stat name="Suites" id="s1-s1" pass="0" fail="2" skip="0">Tests.Suites</stat>
+<stat name="Web Tests" id="s1-s1-s1" pass="0" fail="2" skip="0">Tests.Suites.Web Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-03-11T18:26:33.917636" level="ERROR">Error in file 'd:\Test Automation Architecture\resources\common\BaseTest.robot' on line 3: Importing library 'AppiumLibrary' failed: ModuleNotFoundError: No module named 'AppiumLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  c:\Users\aettuijer\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_debug_adapter
+  D:\Test Automation Architecture
+  c:\Users\aettuijer\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src
+  c:\Users\aettuijer\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored
+  C:\Python313\python313.zip
+  C:\Python313\DLLs
+  C:\Python313\Lib
+  C:\Python313
+  C:\Python313\Lib\site-packages</msg>
+</errors>
+</robot>

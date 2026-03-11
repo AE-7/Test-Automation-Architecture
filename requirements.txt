@@ -1,0 +1,8 @@
+robotframework==6.1.1
+robotframework-seleniumlibrary==6.2.0
+robotframework-appiumlibrary==2.0.0
+robotframework-jsonlibrary==0.5
+allure-robotframework==2.13.2
+reportlab==4.0.7  # Pour génération PDF
+python-docx==1.1.0  # Pour génération Word
+matplotlib==3.7.1  # Pour chartes
